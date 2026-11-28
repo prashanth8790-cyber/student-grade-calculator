@@ -32,6 +32,8 @@ def calculate_grade(average):
     else:
         return "F"
 
+print("all the best")
+
 
 def get_failed_subjects(marks):
     """Returns a list of subjects where the mark is below the pass mark."""
